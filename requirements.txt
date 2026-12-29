@@ -1,0 +1,4 @@
+pymongo>=4.0
+pyodbc>=4.0
+# Optional, to read config from a .env file
+python-dotenv>=1.0
